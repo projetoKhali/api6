@@ -23,7 +23,7 @@ export interface BaseChartSchema extends echarts.EChartsOption {
 
 export interface LineChartSchema extends BaseChartSchema {
   xAxis: {
-    type: 'category' | 'time';
+    type: 'category';
     boundaryGap?: boolean;
     data: string[];
   };

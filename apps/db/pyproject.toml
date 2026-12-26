@@ -14,7 +14,7 @@ readme = "README.md"
 packages = [{ include = "db", from = "src" }]
 
 [tool.poetry.dependencies]
-python = "*"
+python = ">=3.11,<4.0"
 dotenv = "*"
 pymongo = "*"
 psycopg2 = "*"

@@ -17,7 +17,7 @@ sqlx = { version = "0.8.5", features = [
 ] }
 uuid = { version = "1.16.0", features = ["v4"] }
 argon2 = "0.5.3"
-jsonwebtoken = "9.3.1"
+jsonwebtoken = { version = "10.3.0", features = ["aws_lc_rs"] }
 time = "0.3.41"
 actix-rt = "2.10.0"
 actix-cors = "0.7.1"
