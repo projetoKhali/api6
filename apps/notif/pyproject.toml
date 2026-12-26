@@ -14,7 +14,7 @@ readme = "README.md"
 packages = [{ include = "notif", from = "src" }]
 
 [tool.poetry.dependencies]
-python = "*"
+python = ">=3.11,<4.0"
 jinja2 = "*"
 
 db = { path = "../db/" }
